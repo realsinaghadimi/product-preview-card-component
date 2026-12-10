@@ -89,4 +89,10 @@
         place-content: center;
         margin: 1rem;
     }
+
+    .flex-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+    }
 }
