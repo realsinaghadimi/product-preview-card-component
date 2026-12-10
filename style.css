@@ -119,6 +119,12 @@
         background-color: var(--clr-neutral-100);
         border-radius: 0.5rem;
         overflow: hidden;
+        display: grid;
+        max-inline-size: 37.5rem;
+
+        @media(min-width: 37.5rem) {
+            grid-template-columns: 1fr 1fr;
+        }
     }
 
     .product__content {
