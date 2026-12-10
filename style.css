@@ -77,3 +77,16 @@
         text-wrap: balance;
     }
 }
+
+@layer layout {
+    body {
+        font-family: var(--ff-base);
+        font-weight: var(--fw-regular);
+        color: var(--clr-neutral-400);
+        font-size: .875rem;
+        background-color: var(--clr-secondary-200);
+        display: grid;
+        place-content: center;
+        margin: 1rem;
+    }
+}
