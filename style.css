@@ -34,7 +34,7 @@
 
     body {
         line-height: 1.5;
-        min-inline-size: 100svh;
+        min-block-size: 100svh;
     }
 
     img,
@@ -94,5 +94,11 @@
         display: flex;
         flex-wrap: wrap;
         gap: 1rem;
+    }
+
+    .product {
+        background-color: var(--clr-neutral-100);
+        border-radius: .5rem;
+        overflow: hidden;
     }
 }
