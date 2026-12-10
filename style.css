@@ -14,7 +14,6 @@
     --fw-bold: 700;
 }
 
-
 @layer reset {
     *,
     *::before,
@@ -83,7 +82,7 @@
         font-family: var(--ff-base);
         font-weight: var(--fw-regular);
         color: var(--clr-neutral-400);
-        font-size: .875rem;
+        font-size: 0.875rem;
         background-color: var(--clr-secondary-200);
         display: grid;
         place-content: center;
@@ -97,8 +96,17 @@
     }
 
     .product {
+        --content-padding: 1.5rem;
+        --content-spacing: 1rem;
+
         background-color: var(--clr-neutral-100);
-        border-radius: .5rem;
+        border-radius: 0.5rem;
         overflow: hidden;
+    }
+
+    .product__content {
+        display: grid;
+        gap: var(--content-spacing);
+        padding: var(--content-padding);
     }
 }
