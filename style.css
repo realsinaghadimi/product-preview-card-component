@@ -144,4 +144,31 @@
         font-family: var(--ff-accent);
         color: var(--clr-primary-400);
     }
+
+    .button {
+        cursor: pointer;
+        text-decoration: none;
+        padding: 0.75rem 1.5rem;
+        border: 0;
+        border-radius: 0.5rem;
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        gap: 0.5rem;
+        background-color: var(--clr-primary-400);
+        color: var(--clr-neutral-100);
+        font-weight: var(--fw-bold);
+        font-size: 0.925rem;
+    }
+
+    .button[data-icon="shopping-cart"]::before {
+      content: "";
+      background-image: url("images/icon-cart.svg");
+      width: 15px;
+      height: 16px;
+    }
+
+    .button:is(:hover, :focus) {
+      background-color: var(--clr-primary-500);
+    }
 }
