@@ -99,6 +99,17 @@
         display: flex;
         flex-wrap: wrap;
         gap: 1rem;
+        align-items: center;
+    }
+
+    .visually-hidden:not(:focus):not(:active) {
+        clip: rect(0 0 0 0);
+        clip-path: inset(50%);
+        height: 1px;
+        overflow: hidden;
+        position: absolute;
+        white-space: nowrap;
+        width: 1px;
     }
 
     .product {
@@ -126,5 +137,11 @@
         font-size: 2rem;
         font-family: var(--ff-accent);
         color: var(--clr-neutral-900);
+    }
+
+    .product__price {
+        font-size: 2rem;
+        font-family: var(--ff-accent);
+        color: var(--clr-primary-400);
     }
 }
